@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- Top Area: 120dp (matches EqualizerView.paddingTop in activity_edit_equalizer.xml) -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <EditText
+            android:id="@+id/gainValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="12dp"
+            android:background="@android:color/transparent"
+            android:gravity="center"
+            android:inputType="numberSigned|numberDecimal"
+            android:text="0.0"
+            android:textColor="@color/black"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:imeOptions="actionDone"
+            android:selectAllOnFocus="true"
+            android:minWidth="45dp"
+            android:padding="2dp"
+            android:clickable="true"
+            android:focusable="true" />
+    </FrameLayout>
+
+    <!-- Slider Area: Matches the drawing height of the curve -->
+    <FrameLayout
+        android:id="@+id/seekBarContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <SeekBar
+            android:id="@+id/eqSeekBar"
+            android:layout_width="320dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:paddingStart="0dp"
+            android:paddingEnd="0dp"
+            android:thumbOffset="0dp"
+            android:rotation="270"
+            android:splitTrack="false"
+            android:progressDrawable="@drawable/thin_line_track"
+            android:thumbTint="@color/orange" />
+    </FrameLayout>
+
+    <!-- Bottom Area: 60dp (matches EqualizerView.paddingBottom in activity_edit_equalizer.xml) -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="60dp" />
+
+</LinearLayout>
